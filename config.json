@@ -1,0 +1,6 @@
+{
+  "host": "localhost",
+  "port": 5531,
+  "database": "sdl1",
+  "ssl_mode": "disable"
+}
